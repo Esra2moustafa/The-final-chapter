@@ -1,3 +1,13 @@
 # The-final-chapter
-قصة تحوّل استثنائية لطفل وُلد في بريتوريا بجنوب أفريقيا عام 1971، كان يُنظر إليه على أنه مختلف وغريب الأطوار، ليصبح لاحقاً واحداً من أكثر الشخصيات تأثيراً وإثارة للجدل في عالم التكنولوجيا والفضاء. يستعرض الفيديو رحلة إيلون ماسك من عالم الخيال وقصص الأبطال الخارقين إلى بناء إمبراطورية تغيّر شكل المستقبل.
-https://drive.google.com/drive/folders/1PqphfNs9hCapQv6-8fNODdgHwcEsCstU
+project idea: إبراز كيف يمكن للشغف، والخيال، والإصرار على تجاوز الفشل أن يحوّل طفلاً واجه التنمر والعزلة إلى مبتكر يعيد رسم حدود الممكن في التكنولوجيا، والفضاء، والنقل، مع ترك المشاهد في حالة تساؤل وترقب لما هو قادم.
+Team Members:
+ 1- Engy Abdelaziz 
+2-Esraa Mostafa 
+3-Amira Samir 
+4-Noha Abdelnaby
+5-Alfred Maged
+Work plan : scene 1 Engy Abdelaziz 
+scene 2 Esraa mostafa 
+sence 3 Amira samir 
+instructor Mr Galal 
+Baderhttps://drive.google.com/drive/folders/1PqphfNs9hCapQv6-8fNODdgHwcEsCstU
